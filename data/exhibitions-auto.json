@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T13:16:44+09:00",
+  "updatedAt": "2026-12-01T18:58:22+09:00",
   "items": [
     {
       "id": "auto-mot-3439ce13a1",
@@ -354,6 +354,19 @@
       "source_key": "mot",
       "image": "https://www.mot-art-museum.jp/exhibitions/images/20261104_haacke_web_og.jpg",
       "imageSource": "https://www.mot-art-museum.jp/exhibitions/Haacke",
+      "imageEvidence": "meta [property=\"og:image\"]"
+    },
+    {
+      "id": "auto-mimt-24b22595ec",
+      "title": "特設サイトへ",
+      "venue": "三菱一号館美術館",
+      "area": "東京",
+      "start": "2027-02-20",
+      "end": "2027-05-23",
+      "official": "https://mimt.jp/ex_sp/montmartre/teaser",
+      "source_key": "mimt",
+      "image": "https://mimt.jp/wp-content/themes/mimt/assets/img/common/mimt_OGP.png",
+      "imageSource": "https://mimt.jp/ex_sp/montmartre/teaser",
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {

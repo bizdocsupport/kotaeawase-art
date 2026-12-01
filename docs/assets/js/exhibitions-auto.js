@@ -716,6 +716,31 @@ window.KA_EXHIBITIONS.push(...[
     "ticketEvents": []
   },
   {
+    "id": "auto-mimt-24b22595ec",
+    "kind": "exhibition",
+    "title": "特設サイトへ",
+    "shortTitle": "特設サイトへ",
+    "aliases": [
+      "特設サイトへ"
+    ],
+    "venue": "三菱一号館美術館",
+    "area": "東京",
+    "start": "2027-02-20",
+    "end": "2027-05-23",
+    "image": "https://mimt.jp/wp-content/themes/mimt/assets/img/common/mimt_OGP.png",
+    "imageAlt": "特設サイトへ 公式サイト掲載画像",
+    "imageSource": "https://mimt.jp/ex_sp/montmartre/teaser",
+    "imagePosition": "",
+    "guide": "",
+    "official": "https://mimt.jp/ex_sp/montmartre/teaser",
+    "note": "公式サイトから自動取得した開催情報です。",
+    "homePriority": -1000,
+    "large": false,
+    "bigPick": false,
+    "auto": true,
+    "ticketEvents": []
+  },
+  {
     "id": "auto-mot-96c31ea20d",
     "kind": "exhibition",
     "title": "MOTアニュアル2027 身を通す",

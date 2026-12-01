@@ -2,8 +2,8 @@
 
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
-- 自動候補: **56件**
-- 今回の新規候補: **0件**
+- 自動候補: **57件**
+- 今回の新規候補: **1件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -16,7 +16,7 @@
 | 東京国立博物館 | OK | HTTP | 4 |
 | 東京都現代美術館 | ERROR | - | 0 |
 | SOMPO美術館 | OK | HTTP | 8 |
-| 三菱一号館美術館 | OK | HTTP+BROWSER | 1 |
+| 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
 | 大阪中之島美術館 | OK | HTTP | 6 |
 | 京都市京セラ美術館 | OK | HTTP | 11 |
@@ -33,7 +33,11 @@
 
 ## 今回の新規候補
 
-新規候補はありません。
+### 特設サイトへ
+- 会場: 三菱一号館美術館
+- 会期: 2027-02-20 ～ 2027-05-23
+- 公式: https://mimt.jp/ex_sp/montmartre/teaser
+
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
@@ -66,6 +70,7 @@
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [TOKYO ART BOOK FAIR](https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ならば、発明せよ](https://www.mot-art-museum.jp/exhibitions/SUNPRIDE) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ハンス・ハーケ：インフォメーション・フロー](https://www.mot-art-museum.jp/exhibitions/Haacke) |
+| 2027-02-20 | 2027-05-23 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/montmartre/teaser) |
 | 2027-02-20 | 2027-05-30 | 東京都現代美術館 | [MOTアニュアル2027 身を通す](https://www.mot-art-museum.jp/exhibitions/mot-annual-2026) |
 | 2027-02-20 | 2027-05-30 | 東京都現代美術館 | [MOTコレクション](https://www.mot-art-museum.jp/exhibitions/mot-collection-270220) |
 | 2027-02-23 | 2027-05-30 | アーティゾン美術館 | [ARTIZON NOW ひろがる、つながる、コレクション](https://www.artizon.museum/exhibition/detail/615) |
