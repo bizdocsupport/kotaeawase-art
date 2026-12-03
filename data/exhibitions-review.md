@@ -2,8 +2,8 @@
 
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
-- 自動候補: **57件**
-- 今回の新規候補: **0件**
+- 自動候補: **58件**
+- 今回の新規候補: **1件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -19,7 +19,7 @@
 | 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
 | 大阪中之島美術館 | OK | HTTP | 6 |
-| 京都市京セラ美術館 | OK | HTTP | 11 |
+| 京都市京セラ美術館 | OK | HTTP | 12 |
 | 大阪市立美術館 | OK | HTTP | 4 |
 | あべのハルカス美術館 | OK | HTTP | 4 |
 
@@ -33,7 +33,11 @@
 
 ## 今回の新規候補
 
-新規候補はありません。
+### 森本啓太：寄せては返す Closer, Further, Again
+- 会場: 京都市京セラ美術館
+- 会期: 2027-04-24 ～ 2027-05-30
+- 公式: https://kyotocity-kyocera.museum/exhibition/20270424-20270530
+
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
@@ -76,6 +80,7 @@
 | 2027-03-24 | 2027-07-19 | 国立新美術館 | [ディーヴァ展](https://www.nact.jp/exhibition_special/2027/diva2027) |
 | 2027-04-20 | 2027-06-13 | 東京国立博物館 | [智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」](https://www.tnm.jp/modules/r_free_page/index.php?id=2777) |
 | 2027-04-24 | 2027-06-27 | SOMPO美術館 | [描かれたモード ―フランス女性の新時代（仮称）](https://www.sompo-museum.org/exhibitions/2026/mode_francaise) |
+| 2027-04-24 | 2027-05-30 | 京都市京セラ美術館 | [森本啓太：寄せては返す Closer, Further, Again](https://kyotocity-kyocera.museum/exhibition/20270424-20270530) |
 | 2027-04-24 | 2027-06-20 | 大阪市立美術館 | [生誕160周年記念特別展「復活！武藤山治コレクション―国宝を見出した紡績王」](https://www.osaka-art-museum.jp/special_exhibition/muto) |
 | 2027-04-24 | 2027-08-22 | 東京都美術館 | [デュフィ展](https://www.tobikan.jp/exhibition/2027_dufy.html) |
 | 2027-05-22 | 2027-07-19 | あべのハルカス美術館 | [HOKUSAI ―北斎が「北斎」だった時代―](https://www.aham.jp/exhibition/future/hokusai2027) |

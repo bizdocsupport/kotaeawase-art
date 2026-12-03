@@ -891,6 +891,31 @@ window.KA_EXHIBITIONS.push(...[
     "ticketEvents": []
   },
   {
+    "id": "auto-kyocera-f07f773404",
+    "kind": "exhibition",
+    "title": "森本啓太：寄せては返す Closer, Further, Again",
+    "shortTitle": "森本啓太：寄せては返す Closer, Further, Again",
+    "aliases": [
+      "森本啓太：寄せては返す Closer, Further, Again"
+    ],
+    "venue": "京都市京セラ美術館",
+    "area": "京都",
+    "start": "2027-04-24",
+    "end": "2027-05-30",
+    "image": "https://kyotocity-kyocera.museum/wp-content/uploads/KM_073_a_trimmed.jpg",
+    "imageAlt": "森本啓太：寄せては返す Closer, Further, Again 公式サイト掲載画像",
+    "imageSource": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530",
+    "imagePosition": "",
+    "guide": "",
+    "official": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530",
+    "note": "公式サイトから自動取得した開催情報です。",
+    "homePriority": -1000,
+    "large": false,
+    "bigPick": false,
+    "auto": true,
+    "ticketEvents": []
+  },
+  {
     "id": "auto-osaka-art-235da4f322",
     "kind": "exhibition",
     "title": "生誕160周年記念特別展「復活！武藤山治コレクション―国宝を見出した紡績王」",

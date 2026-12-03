@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:58:22+09:00",
+  "updatedAt": "2026-12-04T06:01:42+09:00",
   "items": [
     {
       "id": "auto-mot-3439ce13a1",
@@ -475,6 +475,19 @@
       "source_key": "sompo",
       "image": "https://www.sompo-museum.org/wp-content/uploads/2026/10/mode_francaise-750.jpg",
       "imageSource": "https://www.sompo-museum.org/exhibitions/2026/mode_francaise",
+      "imageEvidence": "meta [property=\"og:image\"]"
+    },
+    {
+      "id": "auto-kyocera-f07f773404",
+      "title": "森本啓太：寄せては返す Closer, Further, Again",
+      "venue": "京都市京セラ美術館",
+      "area": "京都",
+      "start": "2027-04-24",
+      "end": "2027-05-30",
+      "official": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530",
+      "source_key": "kyocera",
+      "image": "https://kyotocity-kyocera.museum/wp-content/uploads/KM_073_a_trimmed.jpg",
+      "imageSource": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530",
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {
