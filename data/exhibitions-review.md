@@ -2,8 +2,8 @@
 
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
-- 自動候補: **58件**
-- 今回の新規候補: **1件**
+- 自動候補: **59件**
+- 今回の新規候補: **2件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -14,7 +14,7 @@
 | 東京都美術館 | OK | HTTP | 5 |
 | 国立新美術館 | OK | HTTP | 3 |
 | 東京国立博物館 | OK | HTTP | 4 |
-| 東京都現代美術館 | ERROR | - | 0 |
+| 東京都現代美術館 | OK | HTTP+BROWSER | 11 |
 | SOMPO美術館 | OK | HTTP | 8 |
 | 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
@@ -27,16 +27,17 @@
 
 - **三菱一号館美術館**: `ブラウザ取得も候補0件: https://mimt.jp/`
 
-### 取得エラー
-
-- **東京都現代美術館**: `https://www.mot-art-museum.jp/exhibitions/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/exhibitions/; BROWSER=RuntimeError: browser HTTP 403 | https://www.mot-art-museum.jp/calendar/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/calendar/; BROWSER=RuntimeError: browser HTTP 403`
-
 ## 今回の新規候補
 
-### 森本啓太：寄せては返す Closer, Further, Again
-- 会場: 京都市京セラ美術館
-- 会期: 2027-04-24 ～ 2027-05-30
-- 公式: https://kyotocity-kyocera.museum/exhibition/20270424-20270530
+### 国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承
+- 会場: 東京都現代美術館
+- 会期: 2026-12-05 ～ 2027-10-19
+- 公式: https://www.mot-art-museum.jp/exhibitions/MOTPlus-Pompidou
+
+### 国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承
+- 会場: 東京都現代美術館
+- 会期: 2026-12-05 ～ 2027-10-19
+- 公式: https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026
 
 ## 自動候補一覧
 
@@ -55,6 +56,8 @@
 | 2026-11-14 | 2026-12-13 | 大阪中之島美術館 | [Osaka Directory 13 Supported by RICHARD MILLE 橘 葉月](https://nakka-art.jp/exhibition-post/osaka-directory-dir13) |
 | 2026-11-19 | 2027-01-11 | 東京都美術館 | [東京都美術館開館100周年記念 あなたが世界を読むために](https://www.tobikan.jp/exhibition/2026_waysofreading.html) |
 | 2026-11-19 | 2027-01-11 | 東京都美術館 | [東京都美術館開館100周年記念 はじまりをひらく 東京都美術館の100年](https://www.tobikan.jp/exhibition/2026_archives.html) |
+| 2026-12-05 | 2027-10-19 | 東京都現代美術館 | [国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承](https://www.mot-art-museum.jp/exhibitions/MOTPlus-Pompidou) |
+| 2026-12-05 | 2027-10-19 | 東京都現代美術館 | [国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承](https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026) |
 | 2026-12-17 | 2027-01-11 | 京都市京セラ美術館 | [「スタジオジブリ企画制作 白隠さんの禅」京都展](https://kyotocity-kyocera.museum/exhibition/20261217-20270111) |
 | 2026-12-19 | 2027-01-16 | 京都市京セラ美術館 | [第119回⽇展京都展](https://kyotocity-kyocera.museum/exhibition/20261219-20270116) |
 | 2026-12-19 | 2027-01-17 | 大阪中之島美術館 | [Osaka Directory 14 Supported by RICHARD MILLE 迫 鉄平](https://nakka-art.jp/exhibition-post/osaka-directory-dir14) |
@@ -67,7 +70,6 @@
 | 2027-01-23 | 2027-02-21 | 大阪中之島美術館 | [乾 真裕子](https://nakka-art.jp/exhibition-post/osaka-directory-dir15) |
 | 2027-02-06 | 2027-05-05 | 京都市京セラ美術館 | [ラファエル・ザルカ：幾何学、時間、スケートボード](https://kyotocity-kyocera.museum/exhibition/20270206-20270505) |
 | 2027-02-06 | 2027-04-04 | 大阪市立美術館 | [円山応挙 リアルの先へ 空間革命](https://www.osaka-art-museum.jp/special_exhibition/10344) |
-| 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [TOKYO ART BOOK FAIR](https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ならば、発明せよ](https://www.mot-art-museum.jp/exhibitions/SUNPRIDE) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ハンス・ハーケ：インフォメーション・フロー](https://www.mot-art-museum.jp/exhibitions/Haacke) |
 | 2027-02-20 | 2027-05-23 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/montmartre/teaser) |

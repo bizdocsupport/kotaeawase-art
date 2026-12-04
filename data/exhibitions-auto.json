@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:01:42+09:00",
+  "updatedAt": "2026-12-04T19:42:21+09:00",
   "items": [
     {
       "id": "auto-mot-3439ce13a1",
@@ -165,6 +165,32 @@
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {
+      "id": "auto-mot-2599eeff81",
+      "title": "国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承",
+      "venue": "東京都現代美術館",
+      "area": "東京",
+      "start": "2026-12-05",
+      "end": "2027-10-19",
+      "official": "https://www.mot-art-museum.jp/exhibitions/MOTPlus-Pompidou",
+      "source_key": "mot",
+      "image": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png",
+      "imageSource": "https://www.mot-art-museum.jp/exhibitions/MOTPlus-Pompidou",
+      "imageEvidence": "meta [property=\"og:image\"]"
+    },
+    {
+      "id": "auto-mot-4bb61f9cba",
+      "title": "国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承",
+      "venue": "東京都現代美術館",
+      "area": "東京",
+      "start": "2026-12-05",
+      "end": "2027-10-19",
+      "official": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026",
+      "source_key": "mot",
+      "image": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png",
+      "imageSource": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026",
+      "imageEvidence": "meta [property=\"og:image\"]"
+    },
+    {
       "id": "auto-kyocera-a39b6482bd",
       "title": "「スタジオジブリ企画制作 白隠さんの禅」京都展",
       "venue": "京都市京セラ美術館",
@@ -315,19 +341,6 @@
       "source_key": "osaka-art",
       "image": "https://www.osaka-art-museum.jp/themes/custom/osaka_museum/images/ogp.jpg",
       "imageSource": "https://www.osaka-art-museum.jp/special_exhibition/10344",
-      "imageEvidence": "meta [property=\"og:image\"]"
-    },
-    {
-      "id": "auto-mot-4bb61f9cba",
-      "title": "TOKYO ART BOOK FAIR",
-      "venue": "東京都現代美術館",
-      "area": "東京",
-      "start": "2027-02-06",
-      "end": "2027-05-16",
-      "official": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026",
-      "source_key": "mot",
-      "image": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png",
-      "imageSource": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026",
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {
