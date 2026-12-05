@@ -6,7 +6,6 @@
 |---|---|---|---|
 | auto | エトランゼたち —洋画家たちのヨーロッパ体験 | no verified official visual | - |
 | auto | 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展 | no verified official visual | - |
-| auto | 国際シンポジウム ポンピドゥ・センターの前衛展：その成果と継承 | ok | https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png |
 | auto | ルーシー・リー展 －東西をつなぐ優美のうつわ－ | no verified official visual | - |
 | auto | ARTIZON NOW ひろがる、つながる、コレクション | no verified official visual | - |
 | auto | エリック・カール展 はじまりは、はらぺこあおむし | no verified official visual | - |
