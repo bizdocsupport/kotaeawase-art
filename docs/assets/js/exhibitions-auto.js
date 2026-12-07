@@ -816,6 +816,31 @@ window.KA_EXHIBITIONS.push(...[
     "ticketEvents": []
   },
   {
+    "id": "auto-nakka-6fd8b873d2",
+    "kind": "exhibition",
+    "title": "テート美術館 ターナー展 ——崇高の絵画、現代美術との対話",
+    "shortTitle": "テート美術館 ターナー展 ——崇高の絵画、現代美術との対話",
+    "aliases": [
+      "テート美術館 ターナー展 ——崇高の絵画、現代美術との対話"
+    ],
+    "venue": "大阪中之島美術館",
+    "area": "大阪",
+    "start": "2027-03-13",
+    "end": "2027-06-27",
+    "image": "https://nakka-art.jp/wp10/wp-content/uploads/2026/11/HPbanner_920ﾃ・52_1118.jpg",
+    "imageAlt": "テート美術館 ターナー展 ——崇高の絵画、現代美術との対話 公式サイト掲載画像",
+    "imageSource": "https://nakka-art.jp/exhibition-post/turner2027",
+    "imagePosition": "",
+    "guide": "",
+    "official": "https://nakka-art.jp/exhibition-post/turner2027",
+    "note": "公式サイトから自動取得した開催情報です。",
+    "homePriority": -1000,
+    "large": false,
+    "bigPick": false,
+    "auto": true,
+    "ticketEvents": []
+  },
+  {
     "id": "auto-aham-362536b9d9",
     "kind": "exhibition",
     "title": "エリック・カール展 はじまりは、はらぺこあおむし",

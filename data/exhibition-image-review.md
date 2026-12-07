@@ -8,6 +8,7 @@
 | auto | 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展 | no verified official visual | - |
 | auto | ルーシー・リー展 －東西をつなぐ優美のうつわ－ | no verified official visual | - |
 | auto | ARTIZON NOW ひろがる、つながる、コレクション | no verified official visual | - |
+| auto | テート美術館 ターナー展 ——崇高の絵画、現代美術との対話 | ok | https://nakka-art.jp/wp10/wp-content/uploads/2026/11/HPbanner_920ﾃ・52_1118.jpg |
 | auto | エリック・カール展 はじまりは、はらぺこあおむし | no verified official visual | - |
 | auto | ディーヴァ展 | no verified official visual | - |
 | auto | HOKUSAI ―北斎が「北斎」だった時代― | no verified official visual | - |

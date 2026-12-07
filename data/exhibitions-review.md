@@ -3,7 +3,7 @@
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
 - 自動候補: **58件**
-- 今回の新規候補: **0件**
+- 今回の新規候補: **1件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -13,13 +13,13 @@
 | 国立西洋美術館 | OK | HTTP | 2 |
 | 東京都美術館 | OK | HTTP | 5 |
 | 国立新美術館 | OK | HTTP | 3 |
-| 東京国立博物館 | OK | HTTP | 4 |
+| 東京国立博物館 | OK | HTTP | 3 |
 | 東京都現代美術館 | ERROR | - | 0 |
 | SOMPO美術館 | OK | HTTP | 8 |
 | 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
-| 大阪中之島美術館 | OK | HTTP | 6 |
-| 京都市京セラ美術館 | OK | HTTP | 12 |
+| 大阪中之島美術館 | OK | HTTP | 7 |
+| 京都市京セラ美術館 | OK | HTTP | 11 |
 | 大阪市立美術館 | OK | HTTP | 4 |
 | あべのハルカス美術館 | OK | HTTP | 4 |
 
@@ -33,7 +33,11 @@
 
 ## 今回の新規候補
 
-新規候補はありません。
+### テート美術館 ターナー展 ——崇高の絵画、現代美術との対話
+- 会場: 大阪中之島美術館
+- 会期: 2027-03-13 ～ 2027-06-27
+- 公式: https://nakka-art.jp/exhibition-post/turner2027
+
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
@@ -43,7 +47,6 @@
 | 2026-09-19 | 2026-12-20 | 京都市京セラ美術館 | [生誕140年記念 染織家 山鹿清華─宙翔ぶイマジネーション](https://kyotocity-kyocera.museum/exhibition/20260919-20261220) |
 | 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [いつかの光を今みている](https://www.mot-art-museum.jp/exhibitions/mot-collection-260919) |
 | 2026-10-09 | 2026-12-13 | 京都市京セラ美術館 | [［2026秋期］コレクションルーム 特集「美術館物語 市美の産声」](https://kyotocity-kyocera.museum/exhibition/20261009-20261213) |
-| 2026-10-14 | 2026-12-06 | 東京国立博物館 | [開創700年記念 特別展「大徳寺 本朝無双之禅苑」](https://www.tnm.jp/modules/r_free_page/index.php?id=2770) |
 | 2026-10-17 | 2027-01-24 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/fontanesi) |
 | 2026-10-24 | 2027-01-31 | アーティゾン美術館 | [エトランゼたち —洋画家たちのヨーロッパ体験](https://www.artizon.museum/exhibition/detail/610) |
 | 2026-10-28 | 2027-02-08 | 国立新美術館 | [少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展](https://www.nact.jp/exhibition_special/2026/shojomanga) |
@@ -71,6 +74,7 @@
 | 2027-02-20 | 2027-05-30 | 東京都現代美術館 | [MOTコレクション](https://www.mot-art-museum.jp/exhibitions/mot-collection-270220) |
 | 2027-02-23 | 2027-05-30 | アーティゾン美術館 | [ARTIZON NOW ひろがる、つながる、コレクション](https://www.artizon.museum/exhibition/detail/615) |
 | 2027-03-06 | 2027-03-28 | SOMPO美術館 | [FACE展2027](https://www.sompo-museum.org/exhibitions/2025/face2027) |
+| 2027-03-13 | 2027-06-27 | 大阪中之島美術館 | [テート美術館 ターナー展 ——崇高の絵画、現代美術との対話](https://nakka-art.jp/exhibition-post/turner2027) |
 | 2027-03-20 | 2027-05-09 | あべのハルカス美術館 | [エリック・カール展 はじまりは、はらぺこあおむし](https://www.aham.jp/exhibition/future/ericcarle) |
 | 2027-03-20 | 2027-07-19 | 国立西洋美術館 | [マティス 黒と白の詩学 —ピエール＆タナ・マティス財団の版画コレクションを中心に](https://www.nmwa.go.jp/jp/exhibitions/2027matisse.html) |
 | 2027-03-24 | 2027-07-19 | 国立新美術館 | [ディーヴァ展](https://www.nact.jp/exhibition_special/2027/diva2027) |
