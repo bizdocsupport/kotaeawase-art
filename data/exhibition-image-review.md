@@ -8,7 +8,6 @@
 | auto | 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展 | no verified official visual | - |
 | auto | ルーシー・リー展 －東西をつなぐ優美のうつわ－ | no verified official visual | - |
 | auto | ARTIZON NOW ひろがる、つながる、コレクション | no verified official visual | - |
-| auto | テート美術館 ターナー展 ——崇高の絵画、現代美術との対話 | ok | https://nakka-art.jp/wp10/wp-content/uploads/2026/11/HPbanner_920ﾃ・52_1118.jpg |
 | auto | エリック・カール展 はじまりは、はらぺこあおむし | no verified official visual | - |
 | auto | ディーヴァ展 | no verified official visual | - |
 | auto | HOKUSAI ―北斎が「北斎」だった時代― | no verified official visual | - |
@@ -17,3 +16,4 @@
 | auto | 「銀河鉄道９９９」５０周年プロジェクト 松本零士展 創作の旅路 | no verified official visual | - |
 | auto | New Objectivity —1960–70年代のアートシーン | no verified official visual | - |
 | auto | 石橋財団コレクション選 特集コーナー展示 ロダンに捧ぐ | no verified official visual | - |
+| auto | ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン 知られざる〈スラヴ叙事詩〉への軌跡」 | ok | https://www.osaka-art-museum.jp/themes/custom/osaka_museum/images/ogp.jpg |

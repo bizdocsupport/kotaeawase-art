@@ -116,7 +116,7 @@
       "url": "https://www.osaka-art-museum.jp/special_exhibition",
       "ok": true,
       "httpStatus": 200,
-      "candidateCount": 4,
+      "candidateCount": 5,
       "fetchMethod": "HTTP",
       "warning": "",
       "error": ""
@@ -137,7 +137,7 @@
     "sourceCount": 12,
     "okCount": 11,
     "errorCount": 1,
-    "candidateCountBeforeManualFilter": 65,
-    "candidateCountAfterManualFilter": 58
+    "candidateCountBeforeManualFilter": 66,
+    "candidateCountAfterManualFilter": 59
   }
 }

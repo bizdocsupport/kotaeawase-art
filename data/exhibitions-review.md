@@ -2,7 +2,7 @@
 
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
-- 自動候補: **58件**
+- 自動候補: **59件**
 - 今回の新規候補: **1件**
 - 監視館: **12館**
 
@@ -20,7 +20,7 @@
 | アーティゾン美術館 | OK | HTTP | 7 |
 | 大阪中之島美術館 | OK | HTTP | 7 |
 | 京都市京セラ美術館 | OK | HTTP | 11 |
-| 大阪市立美術館 | OK | HTTP | 4 |
+| 大阪市立美術館 | OK | HTTP | 5 |
 | あべのハルカス美術館 | OK | HTTP | 4 |
 
 ### 取得警告（フォールバック等）
@@ -33,10 +33,10 @@
 
 ## 今回の新規候補
 
-### テート美術館 ターナー展 ——崇高の絵画、現代美術との対話
-- 会場: 大阪中之島美術館
-- 会期: 2027-03-13 ～ 2027-06-27
-- 公式: https://nakka-art.jp/exhibition-post/turner2027
+### ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン 知られざる〈スラヴ叙事詩〉への軌跡」
+- 会場: 大阪市立美術館
+- 会期: 2027-10-16 ～ 2028-01-23
+- 公式: https://www.osaka-art-museum.jp/special_exhibition/mucha
 
 ## 自動候補一覧
 
@@ -97,6 +97,7 @@
 | 2027-10-02 | 2027-12-12 | 京都市京セラ美術館 | [⽣誕150年 ⽊島櫻⾕](https://kyotocity-kyocera.museum/exhibition/20271002-20271212) |
 | 2027-10-16 | 2028-01-30 | アーティゾン美術館 | [New Objectivity —1960–70年代のアートシーン](https://www.artizon.museum/exhibition/detail/618) |
 | 2027-10-16 | 2028-01-30 | アーティゾン美術館 | [石橋財団コレクション選 特集コーナー展示 ロダンに捧ぐ](https://www.artizon.museum/exhibition/detail/619) |
+| 2027-10-16 | 2028-01-23 | 大阪市立美術館 | [ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン 知られざる〈スラヴ叙事詩〉への軌跡」](https://www.osaka-art-museum.jp/special_exhibition/mucha) |
 | 2027-11-03 | 2028-03-05 | 東京都現代美術館 | [ブライアン・イーノ展（仮称）](https://www.mot-art-museum.jp/exhibitions/ENO) |
 | 2028-01-08 | 2028-02-20 | SOMPO美術館 | [写真と建築（仮称）](https://www.sompo-museum.org/exhibitions/2026/photography_and_architecture) |
 | 2028-03-04 | 2028-03-26 | SOMPO美術館 | [FACE展2028／絵画のゆくえ2028](https://www.sompo-museum.org/exhibitions/2026/face2028-paintings2028) |
