@@ -16,4 +16,3 @@
 | auto | 「銀河鉄道９９９」５０周年プロジェクト 松本零士展 創作の旅路 | no verified official visual | - |
 | auto | New Objectivity —1960–70年代のアートシーン | no verified official visual | - |
 | auto | 石橋財団コレクション選 特集コーナー展示 ロダンに捧ぐ | no verified official visual | - |
-| auto | ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン 知られざる〈スラヴ叙事詩〉への軌跡」 | ok | https://www.osaka-art-museum.jp/themes/custom/osaka_museum/images/ogp.jpg |
