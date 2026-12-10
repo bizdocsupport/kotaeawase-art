@@ -543,17 +543,17 @@ window.KA_EXHIBITIONS.push(...[
   {
     "id": "auto-kyocera-3631924a1d",
     "kind": "exhibition",
-    "title": "藤野裕美子",
-    "shortTitle": "藤野裕美子",
+    "title": "藤野裕美子：事物の地平",
+    "shortTitle": "藤野裕美子：事物の地平",
     "aliases": [
-      "藤野裕美子"
+      "藤野裕美子：事物の地平"
     ],
     "venue": "京都市京セラ美術館",
     "area": "京都",
     "start": "2027-01-15",
     "end": "2027-04-18",
     "image": "https://kyotocity-kyocera.museum/wp-content/uploads/fujinoyumiko.jpg",
-    "imageAlt": "藤野裕美子 公式サイト掲載画像",
+    "imageAlt": "藤野裕美子：事物の地平 公式サイト掲載画像",
     "imageSource": "https://kyotocity-kyocera.museum/exhibition/20270115-20270418",
     "imagePosition": "",
     "guide": "",
