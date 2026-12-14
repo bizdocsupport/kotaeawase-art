@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-10T18:44:05+09:00",
+  "updatedAt": "2026-12-14T18:32:59+09:00",
   "items": [
-    {
-      "id": "auto-mot-3439ce13a1",
-      "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
-      "venue": "東京都現代美術館",
-      "area": "東京",
-      "start": "2026-09-05",
-      "end": "2026-12-13",
-      "official": "https://www.mot-art-museum.jp/exhibitions/Constellation",
-      "source_key": "mot",
-      "image": "https://www.mot-art-museum.jp/exhibitions/images/d158ed6cd8b78d6375813bd98237d90d5e764fc4.jpg",
-      "imageSource": "https://www.mot-art-museum.jp/exhibitions/Constellation",
-      "imageEvidence": "meta [property=\"og:image\"]"
-    },
     {
       "id": "auto-kyocera-5e5119c49b",
       "title": "松延総司：壁",
@@ -41,8 +28,18 @@
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {
+      "id": "auto-mot-ef888e660d",
+      "title": "2026年度 展覧会ラインアップ[2026年4月 – 2027年3月]（PDF）",
+      "venue": "東京都現代美術館",
+      "area": "東京",
+      "start": "2026-09-19",
+      "end": "2027-01-06",
+      "official": "https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf",
+      "source_key": "mot"
+    },
+    {
       "id": "auto-mot-7d7ba36f3a",
-      "title": "いつかの光を今みている",
+      "title": "コレクション展示 開催中 MOTコレクション いつかの光を今みている",
       "venue": "東京都現代美術館",
       "area": "東京",
       "start": "2026-09-19",
@@ -51,19 +48,6 @@
       "source_key": "mot",
       "image": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png",
       "imageSource": "https://www.mot-art-museum.jp/exhibitions/mot-collection-260919",
-      "imageEvidence": "meta [property=\"og:image\"]"
-    },
-    {
-      "id": "auto-kyocera-1005daf56b",
-      "title": "［2026秋期］コレクションルーム 特集「美術館物語 市美の産声」",
-      "venue": "京都市京セラ美術館",
-      "area": "京都",
-      "start": "2026-10-09",
-      "end": "2026-12-13",
-      "official": "https://kyotocity-kyocera.museum/exhibition/20261009-20261213",
-      "source_key": "kyocera",
-      "image": "https://kyotocity-kyocera.museum/wp-content/uploads/KCKM-CR2026_fall_A4_web.jpg",
-      "imageSource": "https://kyotocity-kyocera.museum/exhibition/20261009-20261213",
       "imageEvidence": "meta [property=\"og:image\"]"
     },
     {
@@ -110,19 +94,6 @@
       "source_key": "nakka",
       "image": "https://nakka-art.jp/wp10/wp-content/uploads/2026/06/920_552.jpg",
       "imageSource": "https://nakka-art.jp/exhibition-post/daiei-ten2026",
-      "imageEvidence": "meta [property=\"og:image:secure_url\"]"
-    },
-    {
-      "id": "auto-nakka-936b067f28",
-      "title": "Osaka Directory 13 Supported by RICHARD MILLE 橘 葉月",
-      "venue": "大阪中之島美術館",
-      "area": "大阪",
-      "start": "2026-11-14",
-      "end": "2026-12-13",
-      "official": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13",
-      "source_key": "nakka",
-      "image": "https://nakka-art.jp/wp10/wp-content/uploads/2026/09/OD13_MV_0824.jpg",
-      "imageSource": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13",
       "imageEvidence": "meta [property=\"og:image:secure_url\"]"
     },
     {

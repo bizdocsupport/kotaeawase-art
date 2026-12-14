@@ -28,7 +28,7 @@
       "url": "https://www.nact.jp/exhibition_special/",
       "ok": true,
       "httpStatus": 200,
-      "candidateCount": 3,
+      "candidateCount": 2,
       "fetchMethod": "HTTP",
       "warning": "",
       "error": ""
@@ -52,7 +52,7 @@
       "httpStatus": 200,
       "candidateCount": 9,
       "fetchMethod": "HTTP+BROWSER",
-      "warning": "",
+      "warning": "ブラウザ取得も候補0件: https://www.mot-art-museum.jp/calendar/",
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.sompo-museum.org/exhibitions/",
       "ok": true,
       "httpStatus": 200,
-      "candidateCount": 8,
+      "candidateCount": 7,
       "fetchMethod": "HTTP",
       "warning": "",
       "error": ""
@@ -94,7 +94,7 @@
       "url": "https://nakka-art.jp/exhibition/held/",
       "ok": true,
       "httpStatus": 200,
-      "candidateCount": 7,
+      "candidateCount": 6,
       "fetchMethod": "HTTP",
       "warning": "",
       "error": ""
@@ -105,7 +105,7 @@
       "url": "https://kyotocity-kyocera.museum/ja/exhibition",
       "ok": true,
       "httpStatus": 200,
-      "candidateCount": 11,
+      "candidateCount": 10,
       "fetchMethod": "HTTP",
       "warning": "",
       "error": ""
@@ -137,7 +137,7 @@
     "sourceCount": 12,
     "okCount": 12,
     "errorCount": 0,
-    "candidateCountBeforeManualFilter": 66,
-    "candidateCountAfterManualFilter": 59
+    "candidateCountBeforeManualFilter": 62,
+    "candidateCountAfterManualFilter": 57
   }
 }
