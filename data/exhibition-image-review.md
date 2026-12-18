@@ -4,7 +4,7 @@
 
 | 種別 | 展覧会 | 結果 | 取得画像 |
 |---|---|---|---|
-| auto | 2026年度 展覧会ラインアップ[2026年4月 – 2027年3月]（PDF） | HTTPError | - |
+| auto | 2026年度 展覧会ラインアップ[2026年4月 – 2027年3月]（PDF） | non-HTML official page | - |
 | auto | エトランゼたち —洋画家たちのヨーロッパ体験 | no verified official visual | - |
 | auto | 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展 | no verified official visual | - |
 | auto | ルーシー・リー展 －東西をつなぐ優美のうつわ－ | no verified official visual | - |
