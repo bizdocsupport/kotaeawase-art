@@ -2,8 +2,8 @@
 
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
-- 自動候補: **57件**
-- 今回の新規候補: **0件**
+- 自動候補: **56件**
+- 今回の新規候補: **2件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -14,34 +14,38 @@
 | 東京都美術館 | OK | HTTP | 5 |
 | 国立新美術館 | OK | HTTP | 2 |
 | 東京国立博物館 | OK | HTTP | 3 |
-| 東京都現代美術館 | ERROR | - | 0 |
+| 東京都現代美術館 | OK | HTTP+BROWSER | 9 |
 | SOMPO美術館 | OK | HTTP | 7 |
 | 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
-| 大阪中之島美術館 | OK | HTTP | 6 |
-| 京都市京セラ美術館 | OK | HTTP | 10 |
-| 大阪市立美術館 | OK | HTTP | 5 |
+| 大阪中之島美術館 | OK | HTTP | 5 |
+| 京都市京セラ美術館 | OK | HTTP | 8 |
+| 大阪市立美術館 | OK | HTTP | 4 |
 | あべのハルカス美術館 | OK | HTTP | 4 |
 
 ### 取得警告（フォールバック等）
 
+- **東京都現代美術館**: `ブラウザ取得も候補0件: https://www.mot-art-museum.jp/calendar/`
 - **三菱一号館美術館**: `ブラウザ取得も候補0件: https://mimt.jp/`
-
-### 取得エラー
-
-- **東京都現代美術館**: `https://www.mot-art-museum.jp/exhibitions/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/exhibitions/; BROWSER=RuntimeError: browser HTTP 403 | https://www.mot-art-museum.jp/calendar/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/calendar/; BROWSER=RuntimeError: browser HTTP 403`
 
 ## 今回の新規候補
 
-新規候補はありません。
+### コレクション展示 開催中 MOTコレクション いつかの光を今みている
+- 会場: 東京都現代美術館
+- 会期: 2026-09-19 ～ 2027-01-06
+- 公式: https://www.mot-art-museum.jp/exhibitions/mot-collection-260919
+
+### 「横尾忠則 生老病死・異」
+- 会場: 東京国立博物館
+- 会期: 2027-04-20 ～ 2027-07-04
+- 公式: https://www.tnm.jp/modules/r_free_page/index.php?id=2784
+
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
 |---|---|---|---|
-| 2026-09-12 | 2026-12-20 | 京都市京セラ美術館 | [松延総司：壁](https://kyotocity-kyocera.museum/exhibition/20260912-20261220) |
-| 2026-09-19 | 2026-12-20 | 京都市京セラ美術館 | [生誕140年記念 染織家 山鹿清華─宙翔ぶイマジネーション](https://kyotocity-kyocera.museum/exhibition/20260919-20261220) |
 | 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [2026年度 展覧会ラインアップ[2026年4月 – 2027年3月]（PDF）](https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf) |
-| 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [いつかの光を今みている](https://www.mot-art-museum.jp/exhibitions/mot-collection-260919) |
+| 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [コレクション展示 開催中 MOTコレクション いつかの光を今みている](https://www.mot-art-museum.jp/exhibitions/mot-collection-260919) |
 | 2026-10-17 | 2027-01-24 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/fontanesi) |
 | 2026-10-24 | 2027-01-31 | アーティゾン美術館 | [エトランゼたち —洋画家たちのヨーロッパ体験](https://www.artizon.museum/exhibition/detail/610) |
 | 2026-10-28 | 2027-02-08 | 国立新美術館 | [少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展](https://www.nact.jp/exhibition_special/2026/shojomanga) |
@@ -72,6 +76,7 @@
 | 2027-03-20 | 2027-05-09 | あべのハルカス美術館 | [エリック・カール展 はじまりは、はらぺこあおむし](https://www.aham.jp/exhibition/future/ericcarle) |
 | 2027-03-20 | 2027-07-19 | 国立西洋美術館 | [マティス 黒と白の詩学 —ピエール＆タナ・マティス財団の版画コレクションを中心に](https://www.nmwa.go.jp/jp/exhibitions/2027matisse.html) |
 | 2027-03-24 | 2027-07-19 | 国立新美術館 | [ディーヴァ展](https://www.nact.jp/exhibition_special/2027/diva2027) |
+| 2027-04-20 | 2027-07-04 | 東京国立博物館 | [「横尾忠則 生老病死・異」](https://www.tnm.jp/modules/r_free_page/index.php?id=2784) |
 | 2027-04-20 | 2027-06-13 | 東京国立博物館 | [智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」](https://www.tnm.jp/modules/r_free_page/index.php?id=2777) |
 | 2027-04-24 | 2027-06-27 | SOMPO美術館 | [描かれたモード ―フランス女性の新時代（仮称）](https://www.sompo-museum.org/exhibitions/2026/mode_francaise) |
 | 2027-04-24 | 2027-05-30 | 京都市京セラ美術館 | [森本啓太：寄せては返す Closer, Further, Again](https://kyotocity-kyocera.museum/exhibition/20270424-20270530) |
