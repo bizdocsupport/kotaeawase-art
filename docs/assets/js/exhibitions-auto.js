@@ -418,17 +418,17 @@ window.KA_EXHIBITIONS.push(...[
   {
     "id": "auto-kyocera-3a6c39b2fb",
     "kind": "exhibition",
-    "title": "［2026冬期］コレクションルーム 特集「時を塗る－京都のうるしが映した近代」",
-    "shortTitle": "［2026冬期］コレクションルーム 特集「時を塗る－京都のうるしが映した近代」",
+    "title": "［2026冬期］コレクションルーム 特集「時を塗る—京都のうるしが映した近代」",
+    "shortTitle": "［2026冬期］コレクションルーム 特集「時を塗る—京都のうるしが映した近代」",
     "aliases": [
-      "［2026冬期］コレクションルーム 特集「時を塗る－京都のうるしが映した近代」"
+      "［2026冬期］コレクションルーム 特集「時を塗る—京都のうるしが映した近代」"
     ],
     "venue": "京都市京セラ美術館",
     "area": "京都",
     "start": "2027-01-15",
     "end": "2027-03-14",
     "image": "https://kyotocity-kyocera.museum/wp-content/uploads/kamisakasekka_jinbutsusairei.jpg",
-    "imageAlt": "［2026冬期］コレクションルーム 特集「時を塗る－京都のうるしが映した近代」 公式サイト掲載画像",
+    "imageAlt": "［2026冬期］コレクションルーム 特集「時を塗る—京都のうるしが映した近代」 公式サイト掲載画像",
     "imageSource": "https://kyotocity-kyocera.museum/exhibition/20270115-20270314",
     "imagePosition": "",
     "guide": "",

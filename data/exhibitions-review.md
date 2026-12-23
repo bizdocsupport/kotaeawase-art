@@ -3,7 +3,7 @@
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
 - 自動候補: **56件**
-- 今回の新規候補: **1件**
+- 今回の新規候補: **0件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -14,7 +14,7 @@
 | 東京都美術館 | OK | HTTP | 5 |
 | 国立新美術館 | OK | HTTP | 2 |
 | 東京国立博物館 | OK | HTTP | 3 |
-| 東京都現代美術館 | OK | HTTP+BROWSER | 9 |
+| 東京都現代美術館 | ERROR | - | 0 |
 | SOMPO美術館 | OK | HTTP | 7 |
 | 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
@@ -27,13 +27,13 @@
 
 - **三菱一号館美術館**: `ブラウザ取得も候補0件: https://mimt.jp/`
 
+### 取得エラー
+
+- **東京都現代美術館**: `https://www.mot-art-museum.jp/exhibitions/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/exhibitions/; BROWSER=RuntimeError: browser HTTP 403 | https://www.mot-art-museum.jp/calendar/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/calendar/; BROWSER=RuntimeError: browser HTTP 403`
+
 ## 今回の新規候補
 
-### いつかの光を今みている
-- 会場: 東京都現代美術館
-- 会期: 2026-09-19 ～ 2027-01-06
-- 公式: https://www.mot-art-museum.jp/exhibitions/mot-collection-260919
-
+新規候補はありません。
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
@@ -53,7 +53,7 @@
 | 2027-01-09 | 2027-02-21 | SOMPO美術館 | [生誕130年 東郷青児展](https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary) |
 | 2027-01-09 | 2027-03-22 | 大阪中之島美術館 | [つくる女性の100年](https://nakka-art.jp/exhibition-post/paving-the-way100) |
 | 2027-01-15 | 2027-04-18 | 京都市京セラ美術館 | [藤野裕美子：事物の地平](https://kyotocity-kyocera.museum/exhibition/20270115-20270418) |
-| 2027-01-15 | 2027-03-14 | 京都市京セラ美術館 | [［2026冬期］コレクションルーム 特集「時を塗る－京都のうるしが映した近代」](https://kyotocity-kyocera.museum/exhibition/20270115-20270314) |
+| 2027-01-15 | 2027-03-14 | 京都市京セラ美術館 | [［2026冬期］コレクションルーム 特集「時を塗る—京都のうるしが映した近代」](https://kyotocity-kyocera.museum/exhibition/20270115-20270314) |
 | 2027-01-19 | 2027-03-14 | 東京国立博物館 | [「源氏物語 王朝のかがやき」](https://www.tnm.jp/modules/r_free_page/index.php?id=2763) |
 | 2027-01-23 | 2027-02-21 | 大阪中之島美術館 | [乾 真裕子](https://nakka-art.jp/exhibition-post/osaka-directory-dir15) |
 | 2027-02-06 | 2027-05-05 | 京都市京セラ美術館 | [ラファエル・ザルカ：幾何学、時間、スケートボード](https://kyotocity-kyocera.museum/exhibition/20270206-20270505) |
