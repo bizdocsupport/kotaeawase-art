@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:27:40+09:00",
+  "updatedAt": "2026-12-24T10:31:30+09:00",
   "items": [
     {
       "id": "auto-mot-ef888e660d",
@@ -676,6 +676,16 @@
       "image": "https://www.sompo-museum.org/wp-content/uploads/2026/10/photography_and_architecture-750.jpg",
       "imageSource": "https://www.sompo-museum.org/exhibitions/2026/photography_and_architecture",
       "imageEvidence": "meta [property=\"og:image\"]"
+    },
+    {
+      "id": "auto-tobikan-12e90826cc",
+      "title": "ノルトライン=ヴェストファーレン州立美術館 パウル・クレー あいだの世界",
+      "venue": "東京都美術館",
+      "area": "東京",
+      "start": "2028-01-19",
+      "end": "2028-04-09",
+      "official": "https://www.tobikan.jp/exhibition/2027_klee.html",
+      "source_key": "tobikan"
     },
     {
       "id": "auto-sompo-36718381ec",
