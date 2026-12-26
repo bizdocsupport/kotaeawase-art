@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:31:30+09:00",
+  "updatedAt": "2026-12-26T10:15:50+09:00",
   "items": [
     {
       "id": "auto-mot-ef888e660d",
@@ -26,7 +26,7 @@
     },
     {
       "id": "auto-mimt-68fddf63a5",
-      "title": "特設サイトへ",
+      "title": "の企画展",
       "venue": "三菱一号館美術館",
       "area": "東京",
       "start": "2026-10-17",
@@ -290,7 +290,7 @@
     },
     {
       "id": "auto-mimt-24b22595ec",
-      "title": "特設サイトへ",
+      "title": "次回の企画展",
       "venue": "三菱一号館美術館",
       "area": "東京",
       "start": "2027-02-20",
@@ -437,7 +437,7 @@
     },
     {
       "id": "auto-kyocera-f07f773404",
-      "title": "森本啓太：寄せては返す Closer, Further, Again",
+      "title": "森本啓太：寄せては、返す Closer, Further, Again",
       "venue": "京都市京セラ美術館",
       "area": "京都",
       "start": "2027-04-24",

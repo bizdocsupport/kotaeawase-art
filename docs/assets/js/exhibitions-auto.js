@@ -118,17 +118,17 @@ window.KA_EXHIBITIONS.push(...[
   {
     "id": "auto-mimt-68fddf63a5",
     "kind": "exhibition",
-    "title": "特設サイトへ",
-    "shortTitle": "特設サイトへ",
+    "title": "の企画展",
+    "shortTitle": "の企画展",
     "aliases": [
-      "特設サイトへ"
+      "の企画展"
     ],
     "venue": "三菱一号館美術館",
     "area": "東京",
     "start": "2026-10-17",
     "end": "2027-01-24",
     "image": "https://mimt.jp/wp-content/themes/mimt/assets/img/common/mimt_OGP.png",
-    "imageAlt": "特設サイトへ 公式サイト掲載画像",
+    "imageAlt": "の企画展 公式サイト掲載画像",
     "imageSource": "https://mimt.jp/ex_sp/fontanesi",
     "imagePosition": "",
     "guide": "",
@@ -618,17 +618,17 @@ window.KA_EXHIBITIONS.push(...[
   {
     "id": "auto-mimt-24b22595ec",
     "kind": "exhibition",
-    "title": "特設サイトへ",
-    "shortTitle": "特設サイトへ",
+    "title": "次回の企画展",
+    "shortTitle": "次回の企画展",
     "aliases": [
-      "特設サイトへ"
+      "次回の企画展"
     ],
     "venue": "三菱一号館美術館",
     "area": "東京",
     "start": "2027-02-20",
     "end": "2027-05-23",
     "image": "https://mimt.jp/wp-content/themes/mimt/assets/img/common/mimt_OGP.png",
-    "imageAlt": "特設サイトへ 公式サイト掲載画像",
+    "imageAlt": "次回の企画展 公式サイト掲載画像",
     "imageSource": "https://mimt.jp/ex_sp/montmartre/teaser",
     "imagePosition": "",
     "guide": "",
@@ -818,17 +818,17 @@ window.KA_EXHIBITIONS.push(...[
   {
     "id": "auto-kyocera-f07f773404",
     "kind": "exhibition",
-    "title": "森本啓太：寄せては返す Closer, Further, Again",
-    "shortTitle": "森本啓太：寄せては返す Closer, Further, Again",
+    "title": "森本啓太：寄せては、返す Closer, Further, Again",
+    "shortTitle": "森本啓太：寄せては、返す Closer, Further, Again",
     "aliases": [
-      "森本啓太：寄せては返す Closer, Further, Again"
+      "森本啓太：寄せては、返す Closer, Further, Again"
     ],
     "venue": "京都市京セラ美術館",
     "area": "京都",
     "start": "2027-04-24",
     "end": "2027-05-30",
     "image": "https://kyotocity-kyocera.museum/wp-content/uploads/KM_073_a_trimmed.jpg",
-    "imageAlt": "森本啓太：寄せては返す Closer, Further, Again 公式サイト掲載画像",
+    "imageAlt": "森本啓太：寄せては、返す Closer, Further, Again 公式サイト掲載画像",
     "imageSource": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530",
     "imagePosition": "",
     "guide": "",

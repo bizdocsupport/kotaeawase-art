@@ -3,7 +3,7 @@
 > Phase 2A.4。ここに出た内容はまだ本番サイトには反映されません。
 
 - 自動候補: **57件**
-- 今回の新規候補: **0件**
+- 今回の新規候補: **3件**
 - 監視館: **12館**
 
 ## 取得状況
@@ -14,33 +14,39 @@
 | 東京都美術館 | OK | HTTP | 6 |
 | 国立新美術館 | OK | HTTP | 2 |
 | 東京国立博物館 | OK | HTTP | 3 |
-| 東京都現代美術館 | ERROR | - | 0 |
+| 東京都現代美術館 | OK | HTTP+BROWSER | 9 |
 | SOMPO美術館 | OK | HTTP | 7 |
-| 三菱一号館美術館 | OK | HTTP+BROWSER | 2 |
+| 三菱一号館美術館 | OK | HTTP | 2 |
 | アーティゾン美術館 | OK | HTTP | 7 |
 | 大阪中之島美術館 | OK | HTTP | 5 |
 | 京都市京セラ美術館 | OK | HTTP | 8 |
 | 大阪市立美術館 | OK | HTTP | 4 |
 | あべのハルカス美術館 | OK | HTTP | 4 |
 
-### 取得警告（フォールバック等）
-
-- **三菱一号館美術館**: `ブラウザ取得も候補0件: https://mimt.jp/`
-
-### 取得エラー
-
-- **東京都現代美術館**: `https://www.mot-art-museum.jp/exhibitions/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/exhibitions/; BROWSER=RuntimeError: browser HTTP 403 | https://www.mot-art-museum.jp/calendar/: HTTP=HTTPError: 403 Client Error: Forbidden for url: https://www.mot-art-museum.jp/calendar/; BROWSER=RuntimeError: browser HTTP 403`
-
 ## 今回の新規候補
 
-新規候補はありません。
+### の企画展
+- 会場: 三菱一号館美術館
+- 会期: 2026-10-17 ～ 2027-01-24
+- 公式: https://mimt.jp/ex_sp/fontanesi
+
+### 次回の企画展
+- 会場: 三菱一号館美術館
+- 会期: 2027-02-20 ～ 2027-05-23
+- 公式: https://mimt.jp/ex_sp/montmartre/teaser
+
+### 森本啓太：寄せては、返す Closer, Further, Again
+- 会場: 京都市京セラ美術館
+- 会期: 2027-04-24 ～ 2027-05-30
+- 公式: https://kyotocity-kyocera.museum/exhibition/20270424-20270530
+
 ## 自動候補一覧
 
 | 開始 | 終了 | 美術館 | 展覧会 |
 |---|---|---|---|
 | 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [2026年度 展覧会ラインアップ[2026年4月 – 2027年3月]（PDF）](https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf) |
 | 2026-09-19 | 2027-01-06 | 東京都現代美術館 | [いつかの光を今みている](https://www.mot-art-museum.jp/exhibitions/mot-collection-260919) |
-| 2026-10-17 | 2027-01-24 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/fontanesi) |
+| 2026-10-17 | 2027-01-24 | 三菱一号館美術館 | [の企画展](https://mimt.jp/ex_sp/fontanesi) |
 | 2026-10-24 | 2027-01-31 | アーティゾン美術館 | [エトランゼたち —洋画家たちのヨーロッパ体験](https://www.artizon.museum/exhibition/detail/610) |
 | 2026-10-28 | 2027-02-08 | 国立新美術館 | [少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展](https://www.nact.jp/exhibition_special/2026/shojomanga) |
 | 2026-10-31 | 2027-01-31 | 大阪中之島美術館 | [大英博物館日本美術コレクション 百花繚乱〜海を越えた江戸絵画](https://nakka-art.jp/exhibition-post/daiei-ten2026) |
@@ -61,7 +67,7 @@
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [TOKYO ART BOOK FAIR](https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ならば、発明せよ](https://www.mot-art-museum.jp/exhibitions/SUNPRIDE) |
 | 2027-02-06 | 2027-05-16 | 東京都現代美術館 | [ハンス・ハーケ：インフォメーション・フロー](https://www.mot-art-museum.jp/exhibitions/Haacke) |
-| 2027-02-20 | 2027-05-23 | 三菱一号館美術館 | [特設サイトへ](https://mimt.jp/ex_sp/montmartre/teaser) |
+| 2027-02-20 | 2027-05-23 | 三菱一号館美術館 | [次回の企画展](https://mimt.jp/ex_sp/montmartre/teaser) |
 | 2027-02-20 | 2027-05-30 | 東京都現代美術館 | [MOTアニュアル2027 身を通す](https://www.mot-art-museum.jp/exhibitions/mot-annual-2026) |
 | 2027-02-20 | 2027-05-30 | 東京都現代美術館 | [MOTコレクション](https://www.mot-art-museum.jp/exhibitions/mot-collection-270220) |
 | 2027-02-23 | 2027-05-30 | アーティゾン美術館 | [ARTIZON NOW ひろがる、つながる、コレクション](https://www.artizon.museum/exhibition/detail/615) |
@@ -73,7 +79,7 @@
 | 2027-04-20 | 2027-07-04 | 東京国立博物館 | [「横尾忠則 生老病死・異」](https://www.tnm.jp/modules/r_free_page/index.php?id=2784) |
 | 2027-04-20 | 2027-06-13 | 東京国立博物館 | [智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」](https://www.tnm.jp/modules/r_free_page/index.php?id=2777) |
 | 2027-04-24 | 2027-06-27 | SOMPO美術館 | [描かれたモード ―フランス女性の新時代（仮称）](https://www.sompo-museum.org/exhibitions/2026/mode_francaise) |
-| 2027-04-24 | 2027-05-30 | 京都市京セラ美術館 | [森本啓太：寄せては返す Closer, Further, Again](https://kyotocity-kyocera.museum/exhibition/20270424-20270530) |
+| 2027-04-24 | 2027-05-30 | 京都市京セラ美術館 | [森本啓太：寄せては、返す Closer, Further, Again](https://kyotocity-kyocera.museum/exhibition/20270424-20270530) |
 | 2027-04-24 | 2027-06-20 | 大阪市立美術館 | [生誕160周年記念特別展「復活！武藤山治コレクション―国宝を見出した紡績王」](https://www.osaka-art-museum.jp/special_exhibition/muto) |
 | 2027-04-24 | 2027-08-22 | 東京都美術館 | [デュフィ展](https://www.tobikan.jp/exhibition/2027_dufy.html) |
 | 2027-05-22 | 2027-07-19 | あべのハルカス美術館 | [HOKUSAI ―北斎が「北斎」だった時代―](https://www.aham.jp/exhibition/future/hokusai2027) |
