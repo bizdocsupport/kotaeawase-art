@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:15:50+09:00",
+  "updatedAt": "2026-12-27T09:53:45+09:00",
   "items": [
     {
       "id": "auto-mot-ef888e660d",
@@ -134,16 +134,6 @@
       "image": "https://nakka-art.jp/wp10/wp-content/uploads/2026/09/OD14_MV_0827-scaled.jpg",
       "imageSource": "https://nakka-art.jp/exhibition-post/osaka-directory-dir14",
       "imageEvidence": "meta [property=\"og:image:secure_url\"]"
-    },
-    {
-      "id": "auto-aham-d1abb0eb8d",
-      "title": "ルーシー・リー展 －東西をつなぐ優美のうつわ－",
-      "venue": "あべのハルカス美術館",
-      "area": "大阪",
-      "start": "2026-12-26",
-      "end": "2027-03-07",
-      "official": "https://www.aham.jp/exhibition/future/lucie_rie",
-      "source_key": "aham"
     },
     {
       "id": "auto-sompo-32cbb76acd",

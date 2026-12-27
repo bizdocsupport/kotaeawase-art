@@ -341,31 +341,6 @@ window.KA_EXHIBITIONS.push(...[
     "ticketEvents": []
   },
   {
-    "id": "auto-aham-d1abb0eb8d",
-    "kind": "exhibition",
-    "title": "ルーシー・リー展 －東西をつなぐ優美のうつわ－",
-    "shortTitle": "ルーシー・リー展 －東西をつなぐ優美のうつわ－",
-    "aliases": [
-      "ルーシー・リー展 －東西をつなぐ優美のうつわ－"
-    ],
-    "venue": "あべのハルカス美術館",
-    "area": "大阪",
-    "start": "2026-12-26",
-    "end": "2027-03-07",
-    "image": "",
-    "imageAlt": "",
-    "imageSource": "",
-    "imagePosition": "",
-    "guide": "",
-    "official": "https://www.aham.jp/exhibition/future/lucie_rie",
-    "note": "公式サイトから自動取得した開催情報です。",
-    "homePriority": -1000,
-    "large": false,
-    "bigPick": false,
-    "auto": true,
-    "ticketEvents": []
-  },
-  {
     "id": "auto-sompo-32cbb76acd",
     "kind": "exhibition",
     "title": "生誕130年 東郷青児展",
